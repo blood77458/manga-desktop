@@ -1,0 +1,134 @@
+.triggerHints {
+  font-size: 13px;
+  margin: 8px 0 12px;
+  overflow-wrap: anywhere;
+}
+.triggerHints summary {
+  cursor: pointer;
+  color: #146651;
+  padding: 6px 0;
+}
+.triggerHints button {
+  margin: 3px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.triggerHints button:disabled {
+  opacity: 0.75;
+}
+.nav .bookConfig {
+  display: block;
+  text-align: left;
+  padding: 12px 10px;
+  border: 1px solid #dce6e1;
+  background: white;
+  margin-bottom: 6px;
+  border-radius: 12px;
+}
+.nav .bookConfig:hover {
+  background: #f0f7f4;
+  border-color: #b9d7ca;
+}
+.bookConfig span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #136451;
+  font-weight: 600;
+}
+.bookConfig b,
+.bookConfig small,
+.setup nav strong {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bookConfig b {
+  margin: 8px 0 2px;
+  font-size: 13px;
+}
+.bookConfig small {
+  font-size: 11px;
+}
+.modal.projectSetup,
+.modal.projectSetup:has(.styleLibrary) {
+  width: min(910px, 94vw);
+  height: min(756px, 90vh);
+  max-height: 90vh;
+  padding: 0;
+  overflow: hidden;
+}
+.setup {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+}
+.setup nav {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 14px 16px;
+  gap: 5px;
+  background: #f6f8f7;
+  border-right: 1px solid #e2e9e6;
+  min-width: 0;
+}
+.setup nav strong {
+  padding: 0 9px 20px;
+  font-size: 16px;
+}
+.setup nav > small {
+  padding: 0 10px;
+  line-height: 1.8;
+}
+.setup nav button {
+  justify-content: flex-start;
+  padding: 10px;
+  gap: 10px;
+}
+.setup nav button:last-child {
+  margin-top: 8px;
+  border-top: 1px solid #dde5e0;
+}
+.setupMain {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.setupMain > .row {
+  padding: 18px 22px;
+  border-bottom: 1px solid #e8ecea;
+}
+.setupMain h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.setupBody {
+  overflow: auto;
+  flex: 1;
+  padding: 8px 26px 28px;
+}
+.setupBody .overview button {
+  flex: 1;
+  border: 1px solid #dae5e0;
+  padding: 12px;
+}
+.setupBody .entityBar select {
+  flex: 1;
+  min-width: 0;
+}
+.setupBody details > summary {
+  padding: 10px 0;
+  font-size: 13px;
+}
+.setupBody .triggerHints summary {
+  padding: 4px 0;
+}
+.setupBody .entityBar {
+  position: sticky;
+  top: -8px;
+  background: white;
+  padding: 4px 0;
+  z-index: 1;
+}

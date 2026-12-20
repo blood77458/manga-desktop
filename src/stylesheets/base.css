@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+body,
+button,
+input,
+textarea,
+select {
+  font:
+    14px/1.55 'Microsoft YaHei UI',
+    'Microsoft YaHei',
+    sans-serif;
+  color: #232c2b;
+}
+body {
+  overflow: hidden;
+  background: white;
+}
+button {
+  border: 1px solid transparent;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  padding: 7px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.12s;
+}
+button:hover {
+  background: #edf1f0;
+}
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+button svg {
+  flex-shrink: 0;
+}
+button:focus-visible,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #70b2a2;
+  outline-offset: 1px;
+}
+.primary,
+.primary:hover {
+  background: #166956;
+  color: #fff;
+}
+.primary:hover {
+  background: #0b5746;
+}
+.outlined,
+.modal section button,
+.grid button,
+.task details button,
+.modal > button:not(.primary),
+.pad > .wide {
+  border-color: #dce2df;
+}
+.active,
+.active:hover {
+  color: #096653;
+  background: #e0f1eb;
+}
+.row {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.grow {
+  flex: 1;
+}
+.wide {
+  width: 100%;
+  justify-content: flex-start;
+}
+small {
+  color: #78827e;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.scroll {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4cdca;
+  border-radius: 9px;
+}
+h2,
+h4,
+p {
+  margin: 0;
+}
+h2 {
+  font-size: 19px;
+  letter-spacing: 0.3px;
+}
+h4 {
+  font-size: 13px;
+  margin: 14px 0 10px;
+}
+p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #64706c;
+  margin: 8px 0 13px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+header {
+  height: 61px;
+  padding: 0 19px;
+  border-bottom: 1px solid #dfe4e2;
+}
+header img {
+  width: 30px;
+}
+header strong {
+  font-size: 18px;
+  margin: 0 8px 0 3px;
+  letter-spacing: 2px;
+}
+header i {
+  height: 19px;
+  width: 1px;
+  background: #e1e6e4;
+  margin: 0 8px;
+}
+header small {
+  margin-left: 5px;
+}
+header .title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+header button {
+  max-width: 250px;
+  overflow: hidden;
+}
+header .primary {
+  padding: 8px 17px;
+  margin-left: 4px;
+}
+.workspace {
+  display: flex;
+  height: calc(100vh - 61px);
+}
+aside,
+main,
+.toolbody {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.toolbody {
+  flex: 1;
+}

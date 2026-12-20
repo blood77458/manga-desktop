@@ -1,0 +1,113 @@
+.right {
+  width: clamp(300px, 24vw, 400px);
+  border-right: 1px solid #dfe3e1;
+}
+.tabs {
+  display: flex;
+  padding: 0 18px;
+  border-bottom: 1px solid #e6ebe8;
+  height: 52px;
+  gap: 15px;
+  flex-shrink: 0;
+}
+.tabs button {
+  border-radius: 0;
+  padding: 0 5px;
+  color: #84908b;
+}
+.tabs .chosen {
+  color: #11624e;
+  font-weight: 600;
+  border-bottom: 2px solid #176e59;
+}
+.chat,
+.pad {
+  padding: 19px;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  background: #e4f3ed;
+  color: #126b55;
+  border-radius: 12px;
+  width: 44px;
+  height: 44px;
+  margin: 8px 0 17px;
+}
+.intro p {
+  line-height: 1.9;
+  margin-bottom: 19px;
+}
+.prompts button {
+  border: 1px solid #e4e8e6;
+  border-radius: 10px;
+  width: 100%;
+  justify-content: space-between;
+  margin: 4px 0;
+  padding: 11px 12px;
+  text-align: left;
+  white-space: normal;
+  color: #49554f;
+}
+.prompts svg {
+  color: #93a39d;
+}
+.msg {
+  margin: 16px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.msg b {
+  display: block;
+  color: #166956;
+}
+.user {
+  background: #e8f3ee;
+  padding: 12px;
+  border-radius: 12px;
+  margin-left: 16px;
+}
+.compose {
+  border: 1px solid #ced9d4;
+  border-radius: 16px;
+  padding: 13px;
+  margin: 14px;
+  box-shadow: 0 3px 12px #21362e09;
+}
+.compose:focus-within {
+  border-color: #499984;
+}
+.compose textarea {
+  width: 100%;
+  resize: none;
+  outline: none;
+  border: none;
+  height: 82px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+.context {
+  display: inline-block;
+  border-radius: 6px;
+  background: #eef3f1;
+  color: #57726a;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+.compose button.quiet {
+  color: #66756e;
+  font-size: 12px;
+  padding: 5px;
+}
+.send {
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+}
+main {
+  flex: 1;
+  min-width: 0;
+  background: #e8ecea;
+}

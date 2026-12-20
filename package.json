@@ -1,0 +1,79 @@
+{
+  "name": "manga-desktop",
+  "version": "0.1.5",
+  "description": "画序 · 本地漫画工作室",
+  "author": "Manga Desktop",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs",
+  "scripts": {
+    "dev": "npm run build && electron .",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "pack": "npm run build && node scripts/notices.mjs && electron-builder --win nsis --x64",
+    "e2e": "node tests/e2e.mjs",
+    "test:mcp": "node mcp/test.mjs",
+    "test:desktop": "node tests/e2e.mjs && node tests/agent.mjs && node tests/style.mjs && node tests/paths.mjs && node tests/books.mjs && electron tests/network.mjs",
+    "check": "npm run build && npm test && npm run test:desktop",
+    "setup:engines": "python scripts/engines.py",
+    "art": "node scripts/art.mjs",
+    "probe": "electron scripts/probe.mjs"
+  },
+  "build": {
+    "appId": "studio.manga.huaxu",
+    "productName": "MangaDesktop",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop/**",
+      "dist/**",
+      "shared/**",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "desktop/drawing/illustrate.py"
+    ],
+    "extraResources": [
+      {
+        "from": "runtime",
+        "to": "runtime"
+      }
+    ],
+    "win": {
+      "icon": "public/icon.png",
+      "signExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "shortcutName": "画序 Manga Desktop",
+      "include": "build/installer.nsh"
+    },
+    "electronDist": "node_modules/electron/dist"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^41.10.7",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "1.58",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "jspdf": "^4.2.1",
+    "konva": "^10.14.0",
+    "lucide-react": "^0.563.0",
+    "pngjs": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-konva": "^19.3.2",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  }
+}

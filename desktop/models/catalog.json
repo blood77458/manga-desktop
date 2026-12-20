@@ -1,0 +1,120 @@
+{
+  "moss": {
+    "repo": "OpenMOSS-Team/MOSS-Image-SFT",
+    "revision": "f972bd4b4b9e3852133cc5da954d87bc32cd8fb9",
+    "files": [
+      {
+        "name": "LICENSE",
+        "bytes": 11358,
+        "hash": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "name": "model_index.json",
+        "bytes": 412,
+        "hash": "e0d852161bd5721db9faf3827b6a589cc063840f"
+      },
+      {
+        "name": "scheduler/scheduler_config.json",
+        "bytes": 494,
+        "hash": "899d57de13c4ed6ee76ed25117e382e99efbfccc"
+      },
+      {
+        "name": "text_encoder/config.json",
+        "bytes": 2813,
+        "hash": "a745bd0815eddf6b913e3a4ecf9cc9ed5f5f5625"
+      },
+      {
+        "name": "text_encoder/model-00001-of-00004.safetensors",
+        "bytes": 4973910744,
+        "hash": "abfaa3d3a8612508c85ee8f6da9c734b862f10298b903765c4ad384177c32b0b"
+      },
+      {
+        "name": "text_encoder/model-00002-of-00004.safetensors",
+        "bytes": 4988364288,
+        "hash": "9112637fa6bf4d07bafd6ae268852b18d3d0c1242f4ee901c5579006e5bd4894"
+      },
+      {
+        "name": "text_encoder/model-00003-of-00004.safetensors",
+        "bytes": 4954202112,
+        "hash": "956f1ef51d0cfe610b0d22987c0b7821c36e3ce228abceccef523518bcf079dc"
+      },
+      {
+        "name": "text_encoder/model-00004-of-00004.safetensors",
+        "bytes": 1869001848,
+        "hash": "9e21d20e8adde88c3e0b65d4a0d251f143d98ee9d52db36b4348361091e4e208"
+      },
+      {
+        "name": "text_encoder/model.safetensors.index.json",
+        "bytes": 64641,
+        "hash": "f0ed1b0ede41b6f8b6e1170abebf8d4468a93779"
+      },
+      {
+        "name": "tokenizer/chat_template.jinja",
+        "bytes": 7756,
+        "hash": "a585dec894e63da457d9440ec6aa7caa16d20860"
+      },
+      {
+        "name": "tokenizer/tokenizer.json",
+        "bytes": 19989325,
+        "hash": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+      },
+      {
+        "name": "tokenizer/tokenizer_config.json",
+        "bytes": 1123,
+        "hash": "6913705fa6a05ee4498df98d776803ba8b39f413"
+      },
+      {
+        "name": "transformer/config.json",
+        "bytes": 240,
+        "hash": "09ba6435c9566086eab63a37366157a97d9fa2d8"
+      },
+      {
+        "name": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+        "bytes": 4991978016,
+        "hash": "e40d3444940a0b0fd7cd45ba7959a5bd3d5efd7ddf87aae5ce4d87ce8aa03d01"
+      },
+      {
+        "name": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+        "bytes": 4983137016,
+        "hash": "d106da790ec2924ffd8af04b4ffa8f8de281a974b58e55649c3ec596dc8ef033"
+      },
+      {
+        "name": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+        "bytes": 189549184,
+        "hash": "11f637ab17c7093344a6110a1e87ffda8e56558dc55183d8e790222cfcdcf52d"
+      },
+      {
+        "name": "transformer/diffusion_pytorch_model.safetensors.index.json",
+        "bytes": 40298,
+        "hash": "97208f5194db604c0b57f5d3a983dc7ce0e53bb5"
+      },
+      {
+        "name": "vae/config.json",
+        "bytes": 838,
+        "hash": "3c982a055138a9d5b52bac025c1831949c489a92"
+      },
+      {
+        "name": "vae/diffusion_pytorch_model.safetensors",
+        "bytes": 249521372,
+        "hash": "c3bdf94dc67ec69b30ea9fe1fa8340085679cae64d019f7c7e4a9921f1a7f17a"
+      }
+    ]
+  },
+  "llama": {
+    "repo": "mradermacher/Qwen3-VL-4B-Instruct-Uncensored-GGUF",
+    "folder": "llama-felldude-q8",
+    "revision": "a7d151012b3048e51e38c4c68ea4dca12ddd023c",
+    "files": [
+      {
+        "name": "Qwen3-VL-4B-Instruct-Uncensored.Q8_0.gguf",
+        "bytes": 4280406976,
+        "hash": "c04fdef6c5bd92fac304fcfca962b308436bc0f1220381db29546241508cbed8"
+      },
+      {
+        "name": "Qwen3-VL-4B-Instruct-Uncensored.mmproj-f16.gguf",
+        "bytes": 836180576,
+        "hash": "6c4afdbc7d22c517c87f961aad48e6e5fd332f9b57fc4ae0f8e1414774f188f1"
+      }
+    ]
+  }
+}

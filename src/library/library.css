@@ -1,0 +1,125 @@
+.library {
+  width: clamp(192px, 16vw, 247px);
+  background: #f7f8f7;
+  padding: 15px 13px 10px;
+  border-right: 1px solid #e1e6e4;
+  position: relative;
+}
+.project {
+  min-width: 0;
+  flex: 1;
+  justify-content: flex-start;
+  font-weight: bold;
+}
+.project span,
+.layer span,
+.sheet small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+  text-align: left;
+}
+.project span {
+  flex: 1;
+}
+.works {
+  position: absolute;
+  top: 54px;
+  left: 12px;
+  right: 12px;
+  background: white;
+  border: 1px solid #d8dfdb;
+  padding: 6px;
+  box-shadow: 0 10px 28px #1028251c;
+  border-radius: 12px;
+  z-index: 5;
+  max-height: 55vh;
+  overflow: auto;
+}
+.library h4,
+.pages > div > small {
+  margin-left: 9px;
+}
+.pages > div > small {
+  margin-bottom: 8px;
+}
+.sheet {
+  display: flex;
+  gap: 13px;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  justify-content: flex-start;
+  padding: 9px 10px;
+  border-radius: 10px;
+  margin-bottom: 7px;
+}
+.sheet div {
+  min-width: 0;
+}
+.sheet b {
+  font-size: 13px;
+}
+.sheet small {
+  margin-top: 4px;
+}
+.current,
+.current:hover {
+  background: #e3f1ec;
+  border-color: #bcd9cf;
+  color: #115f4f;
+}
+.thumbPage {
+  box-shadow: 0 1px 4px #15292a21;
+}
+.ops {
+  justify-content: space-evenly;
+  margin: 5px 0 12px;
+}
+.nav {
+  border-top: 1px solid #dfe5e2;
+  padding-top: 10px;
+}
+.nav button {
+  display: flex;
+  width: 100%;
+  justify-content: flex-start;
+  padding: 10px 12px;
+  gap: 13px;
+}
+.workRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+.workRow span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workRow .wide {
+  min-width: 0;
+  justify-content: flex-start;
+}
+button.removeWork {
+  color: #a73630;
+}
+button.removeWork:hover {
+  background: #fff0ee;
+}
+.deletedWork {
+  padding: 12px 0;
+  border-bottom: 1px solid #e1e6e4;
+}
+.deletedWork .grow {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.deletedWork small {
+  display: block;
+  margin-top: 4px;
+}
+.deletedWork button {
+  flex-shrink: 0;
+}

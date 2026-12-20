@@ -1,0 +1,53 @@
+{
+  "huihui": {
+    "repo": "noctrex/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+    "folder": "llama-huihui-v1",
+    "revision": "0e204140ef43727fb4ee4d4bbd88c948c64719df",
+    "files": [
+      {
+        "name": "Huihui-Qwen3-VL-4B-Instruct-abliterated-Q4_K_M.gguf",
+        "bytes": 2497282240,
+        "hash": "9789bbc02e77bf3b9cfe7b54a6b212a1e8904ffc77df61243353a05fcb203167"
+      },
+      {
+        "name": "mmproj-F16.gguf",
+        "bytes": 836180576,
+        "hash": "3aedbce332390ff9c4bac496d76490d8c27e4c86b57bed9039d584853a7bfa78"
+      }
+    ]
+  },
+  "original": {
+    "repo": "unsloth/Qwen3-VL-4B-Instruct-GGUF",
+    "revision": "00c00da0690c4b14b5539b02c4ea5d7c9102b35e",
+    "files": [
+      {
+        "name": "Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+        "bytes": 2497282336,
+        "hash": "d4dcd426bfba75752a312b266b80fec8136fbaca13c62d93b7ac41fa67f0492b"
+      },
+      {
+        "name": "mmproj-F16.gguf",
+        "bytes": 836180640,
+        "hash": "1b9f4e92f0fbda14d7d7b58baed86039b8a980fe503d9d6a9393f25c0028f1fc"
+      }
+    ]
+  },
+  "heretic": {
+    "repo": "本地 · Qwen3-VL-4B-Heretic2.1 BF16",
+    "folder": "llama-heretic-bf16",
+    "localOnly": true,
+    "revision": "heretic-bf16-5823a0ec-v1",
+    "files": [
+      {
+        "name": "Heretic2.1-BF16.gguf",
+        "bytes": 8051285888,
+        "hash": "5823a0ec43ab504859f4c95d467737390cbbd78e414b45aee766cc4c9911338f"
+      },
+      {
+        "name": "mmproj-F16.gguf",
+        "bytes": 836180640,
+        "hash": "1b9f4e92f0fbda14d7d7b58baed86039b8a980fe503d9d6a9393f25c0028f1fc"
+      }
+    ]
+  }
+}

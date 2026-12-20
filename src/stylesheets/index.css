@@ -1,0 +1,10 @@
+@import './base.css';
+@import '../library/library.css';
+@import '../assistant/assistant.css';
+@import '../canvas/canvas.css';
+@import '../app/dialogs.css';
+@import '../styles/style-library.css';
+@import '../settings/models.css';
+@import '../assistant/mentions.css';
+@import '../models/weights.css';
+@import '../entities/wardrobe.css';

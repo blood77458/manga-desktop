@@ -1,0 +1,50 @@
+.layerBar {
+  width: 100%;
+  border-radius: 0;
+  padding: 8px 16px;
+  border-top: 1px solid #dae6df;
+  background: #f5faf7;
+  color: #166956;
+  font-size: 12px;
+}
+.layerBar span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  text-align: left;
+  margin-left: 10px;
+  color: #475c55;
+}
+.compose .scopePicker {
+  width: auto;
+  margin-left: 6px;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+.wardrobe select {
+  min-width: 0;
+  flex: 1;
+  width: auto;
+}
+.wardrobe small {
+  display: block;
+  overflow-wrap: anywhere;
+  margin: 5px 0;
+}
+.wardrobe .bindingLine {
+  border-bottom: 1px solid #e4ebe7;
+  gap: 16px;
+  font-size: 13px;
+}
+.wardrobe section {
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+}
+.wardrobe section strong {
+  min-width: 0;
+}
+.wardrobe section b {
+  white-space: nowrap;
+  color: #166956;
+  font-size: 12px;
+}

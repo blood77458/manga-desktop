@@ -1,0 +1,17 @@
+.quickWeights label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(90px, 1.25fr) 40px;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+}
+.quickWeights span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.quickWeights b {
+  text-align: right;
+  color: #146651;
+  font-variant-numeric: tabular-nums;
+}

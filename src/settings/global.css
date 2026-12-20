@@ -1,0 +1,37 @@
+.modal.globalSettings {
+  width: min(960px, 94vw);
+  max-height: 92vh;
+}
+.globalSettings .globalTabs {
+  border-bottom: 1px solid #dce6e2;
+  padding-bottom: 12px;
+}
+.globalSettings .pathGroup {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5ebe7;
+}
+.globalSettings .pathLocation {
+  min-width: 0;
+  flex: 1;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.pathLocation > div {
+  font-size: 13px;
+  color: #536660;
+}
+.globalSettings .pathLocation small {
+  margin-left: 5px;
+}
+.globalSettings .extraPath {
+  padding: 8px 0 0 20px;
+}
+.globalSettings .pathGroup button {
+  font-size: 13px;
+  padding: 6px 9px;
+}
+.globalSettings pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
